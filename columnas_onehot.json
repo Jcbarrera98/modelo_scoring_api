@@ -1,0 +1,21 @@
+[
+    "Edad",
+    "Nivel_Endeudamiento",
+    "Score_Credito",
+    "Antiguedad_Empleo",
+    "Endeudamiento_Alto",
+    "Ingreso_Log",
+    "Ciudad_BOGOTA",
+    "Ciudad_CALI",
+    "Ciudad_CARTAGENA",
+    "Ciudad_MEDELLIN",
+    "Grado_Escolaridad_Secundaria",
+    "Grado_Escolaridad_Tecnico",
+    "Grado_Escolaridad_Universitario",
+    "Tipo_Empleo_INDEPENDIENTE",
+    "Tipo_Empleo_INFORMAL",
+    "Rango_Edad_ADULTO_JOVEN",
+    "Rango_Edad_ADULTO_MAYOR",
+    "Rango_Edad_JOVEN",
+    "Rango_Edad_SENIOR"
+]
